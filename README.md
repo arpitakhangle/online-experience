@@ -1,1 +1,2 @@
-#npm sta
+#npm install
+#npm start
